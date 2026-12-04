@@ -1,7 +1,12 @@
-// news-image-20261204 entry (Node 22, standard library only).
+// news-image-20261204 entry, version 2 (Node 22, standard library only).
 // The image is entry.png beside this file; the program copies it to
 // /output/entry.png (or $MAKEFUN_OUTPUT_DIR when set) byte for byte.
 // No network, no randomness: every run writes identical bytes.
+//
+// v2: 24 dated stories of Friday 4 December 2026 across six continents,
+// a schematic world map with numbered story dots, and a date-check line.
+// The image is drawn by gen_v2.py (Python/PIL, deterministic) from reports
+// published on 4 December 2026; this program only copies the finished PNG.
 //
 // Local check:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
